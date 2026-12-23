@@ -5,3 +5,5 @@ In the module configuration enter the IP of your BroadLink RM4 Pro device (more 
 actions to learn codes (by pressing the "learn" button inside of the action) and then send out the codes.
 
 Open the module logs for further instructions during the learning phase. 
+
+Each connection controls only the device at the IP address entered in its configuration, so use one connection per device. It is recommended to give the device a fixed address (DHCP reservation).
